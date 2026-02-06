@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Sensitive / local dev files (do not commit)
+*.pem
+.env
+.env.local
+
+# Logs
+*.log
+ZET-debug.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
